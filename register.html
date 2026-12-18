@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient Registration</title>
+
+<style>
+
+body{
+    background:#F8F5F2;
+    font-family:Arial,sans-serif;
+}
+
+header{
+    background:#800000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+}
+
+.container{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px lightgray;
+}
+
+h2{
+    text-align:center;
+    color:#800000;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    background:#800000;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#B22222;
+}
+
+.token{
+    margin-top:20px;
+    text-align:center;
+    background:#ffe6e6;
+    padding:15px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>QueueCare</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="register.html">Register</a>
+<a href="doctors.html">Doctors</a>
+<a href="token.html">Token</a>
+<a href="bloodbank.html">Blood Bank</a>
+<a href="feedback.html">Feedback</a>
+<a href="emergency.html">Emergency</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<h2>Patient Registration</h2>
+
+<form>
+
+<input type="text" placeholder="Enter Your Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+
+<option>Select Department</option>
+
+<option>Dental</option>
+
+<option>Cardiology</option>
+
+<option>Orthopedic</option>
+
+<option>ENT</option>
+
+</select>
+
+<button type="submit">
+Get Token
+</button>
+
+</form>
+
+<div class="token">
+
+<h3>Your Token Number</h3>
+
+<h1>QC-105</h1>
+
+<p>Please wait for your turn.</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
